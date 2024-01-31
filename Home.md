@@ -1,4 +1,5 @@
 # 文档目录
 *  [1、快速入门](https://github.com/FinHackCN/finhack/wiki/1%E3%80%81%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 *  [2、文件结构](https://github.com/FinHackCN/finhack/wiki/2%E3%80%81%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84)
+*  [3、执行过程](https://github.com/FinHackCN/finhack/wiki/3%E3%80%81%E6%89%A7%E8%A1%8C%E8%BF%87%E7%A8%8B)
 * 其余todo
