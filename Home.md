@@ -6,4 +6,6 @@
 *  [5、因子工程](https://github.com/FinHackCN/finhack/wiki/5%E3%80%81%E5%9B%A0%E5%AD%90%E5%B7%A5%E7%A8%8B)
 *  [6、机器学习](https://github.com/FinHackCN/finhack/wiki/6%E3%80%81%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0)
 *  [7、策略编写](https://github.com/FinHackCN/finhack/wiki/7%E3%80%81%E7%AD%96%E7%95%A5%E7%BC%96%E5%86%99)
+*  [8、回溯测试](https://github.com/FinHackCN/finhack/wiki/8%E3%80%81%E5%9B%9E%E6%BA%AF%E6%B5%8B%E8%AF%95)(简单写了点，待完善)
+*  [9、实盘接入](https://github.com/FinHackCN/finhack/wiki/9%E3%80%81%E5%AE%9E%E7%9B%98%E6%8E%A5%E5%85%A5)(简单写了点，待完善)
 * 其余todo
