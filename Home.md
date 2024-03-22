@@ -9,3 +9,7 @@
 *  [8、回溯测试](https://github.com/FinHackCN/finhack/wiki/8%E3%80%81%E5%9B%9E%E6%BA%AF%E6%B5%8B%E8%AF%95)(简单写了点，待完善)
 *  [9、实盘接入](https://github.com/FinHackCN/finhack/wiki/9%E3%80%81%E5%AE%9E%E7%9B%98%E6%8E%A5%E5%85%A5)(简单写了点，待完善)
 * 其余todo
+
+另外，当前项目bug比较多，未经过测试，仅供学习使用，勿用做生产
+
+跑不通也很正常，因为我天天改代码，不知道传上去的ok不ok，有耐心的话可以再等两周我出个稳定版
