@@ -21,6 +21,6 @@
 | 框架本身 | [架构与扩展.md](https://github.com/FinHackCN/finhack/wiki/%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%89%A9%E5%B1%95)——一条命令怎么走、怎么加模块 / 数据源 / 引擎 |
 | 疑难 | [常见问题.md](https://github.com/FinHackCN/finhack/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) |
 
-其它：[CHANGELOG.md](https://github.com/FinHackCN/finhack/blob/main/CHANGELOG.md)（每次行为性改动与回滚方法）、[PRELOAD_CONFIG_GUIDE.md](https://github.com/FinHackCN/finhack/blob/main/PRELOAD_CONFIG_GUIDE.md)（回测预加载配置）。
+其它：[CHANGELOG.md](https://github.com/FinHackCN/finhack/wiki/https%3A//github.com/FinHackCN/finhack/blob/main/CHANGELOG)（每次行为性改动与回滚方法）、[PRELOAD_CONFIG_GUIDE.md](https://github.com/FinHackCN/finhack/wiki/https%3A//github.com/FinHackCN/finhack/blob/main/PRELOAD_CONFIG_GUIDE)（回测预加载配置）。
 
 本页里的截图与命令行输出来自一份按「快速开始」搭起来的演示项目（100 只 A 股、2019～2025 日线）；数据不同，图里的数字自然不同，演示数据的来源见快速开始一文；素材在 `assets/`。
