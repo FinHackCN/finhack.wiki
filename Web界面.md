@@ -4,7 +4,7 @@
 
 左侧 15 个页面按「首页 / 因子 / 策略 / 模型 / 系统」分组，顶栏是全局的市场 / 频率切换、搜索、收藏、最近通知。下面的截图来自一份演示项目（按 [快速开始.md](https://github.com/FinHackCN/finhack/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B) 搭的 100 只 A 股项目），数据不同，图里的数字自然不同。
 
-![dashboard 走一遍：研究首页 → 因子分析 → 因子研究 → 回测报告 → 模拟盘](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/demo-dashboard.gif)
+![dashboard 走一遍：研究首页 → 因子分析 → 因子研究 → 回测报告 → 模拟盘](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/demo-dashboard.gif)
 
 页面文件按「项目 `data/reports/dashboard.html` → 框架内置（`finhack/widgets/dashboard/dashboard.html`）」的顺序取，`/static/` 下的 js 同理；新建项目不再拷贝自己的副本，用的就是框架内置那份——所以 `pip install -e .` 升级后重启 `finhack server run`，页面就是最新的。
 
@@ -14,7 +14,7 @@
 
 ### 研究首页
 
-![研究首页](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/dashboard-overview.png)
+![研究首页](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/dashboard-overview.png)
 
 - 顶栏五个数字：市场数、已分析因子（MySQL `factors_analysis` 的条数）、ML 模型、回测记录、最佳夏普（点击分别跳到对应页面）。
 - 「调度器」一行是本机调度器（finhack-dc，另一个服务）的状态与任务数——没装就是灰的，不影响任何功能。
@@ -25,7 +25,7 @@
 
 ### 因子研究
 
-![因子研究](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/factor-research.png)
+![因子研究](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/factor-research.png)
 
 WorldQuant 式的单因子深度分析：输入因子名与起止日期，点「深度分析」（因子多、标的多时要等一会儿）。
 
@@ -36,7 +36,7 @@ WorldQuant 式的单因子深度分析：输入因子名与起止日期，点「
 
 ### 因子分析
 
-![因子分析](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/factor-analysis.png)
+![因子分析](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/factor-analysis.png)
 
 `finhack factor analys` / `analys_all` 入库的分析记录榜单：每个因子每个周期的 IC / IR / 夏普 / 覆盖度 / 换手 / 得分，按市场 / 频率 / 来源筛选，可按 IC 下限、只看 IC≥、只看因子等条件过滤；点表头排序；点「分析 ›」按该行的区间口径进因子研究；「删记录」删掉选中的分析记录。
 
@@ -46,13 +46,13 @@ LLM（GPT / Kimi）或遗传规划（gplearn）生成公式 → 计算并分析 
 
 ### 因子资产
 
-![因子资产](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/factor-assets.png)
+![因子资产](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/factor-assets.png)
 
 因子库的目录视图（纯目录扫描、不加载 pkl）：每个因子的类型（matrix / vector / pred）、起止年、代码数、占用、IC（有分析记录时显示）；「新建因子」直接写公式入库，「按 alphalist 重算」「🩺 体检」（因子体检：缺年、空值率、异常），批量删除。
 
 ### 指标管理
 
-![指标管理](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/indicator-manager.png)
+![指标管理](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/indicator-manager.png)
 
 项目 `indicators/` 下的指标模块（按市场 / 频率）：模块名、路径、指标数、入库数、最后修改；点模块看源码与该模块定义的指标；「批量计算」把选中模块的指标算入库，`__init__.py` / `all` 是分组清单；可新建模块、保存（带预检：语法、依赖字段、冲突）。
 
@@ -60,43 +60,43 @@ LLM（GPT / Kimi）或遗传规划（gplearn）生成公式 → 计算并分析 
 
 ### 策略库
 
-![策略库](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/strategy-library.png)
+![策略库](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/strategy-library.png)
 
 项目 `strategies/{market}/` 下全部策略文件：中文名、市场、频率、大小、最后修改、回测次数、最佳收益、最佳夏普；「打开」进编辑器，「中心」进策略中心，「克隆」「删」。
 
 ### 策略编辑器（也是回测页）
 
-![策略编辑器](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/strategy-editor.png)
+![策略编辑器](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/strategy-editor.png)
 
 左边 Monaco 编辑器（选策略、新建、自动保存、版本快照与对比），右边回测控制条：起止日期、初始资金、频率、「高级」（基准、标的池、手续费、滑点）、「网格」（参数网格）。「运行回测」后右边实时画权益曲线，结束后出完整报告：
 
 | | |
 |---|---|
-| ![回测报告：净值与回撤](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/backtest-report-charts.png) | ![回测报告：每日资产与交易记录](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/backtest-report-trades.png) |
+| ![回测报告：净值与回撤](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/backtest-report-charts.png) | ![回测报告：每日资产与交易记录](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/backtest-report-trades.png) |
 
 报告内容：总收益 / 夏普 / 最大回撤 / 年化四张卡；「完整绩效指标」（基准相对、收益性、风险、交易四组）；净值曲线（策略 / 基准 / 超额）、回撤、每日资产 / 持仓 / 盈亏、交易记录（买卖、成交时间、数量、价格）；可切换 quantstats 报告、下载 pkl。报告对应的策略与编辑器里打开的不一致时，顶部会提示「直接改代码会改错文件」。
 
 ### 策略中心
 
-![策略中心](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/strategy-hub.png)
+![策略中心](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/strategy-hub.png)
 
 「这个策略做得怎么样」的答案页——按策略聚合：概览（回测足迹、最佳夏普、版本、对账）、全部回测（跨引擎时间线：native / paper / 外部引擎，收益 / 夏普 / 回撤 / 成交数，三类结果的收益与回撤同口径显示）、版本快照、对账报告。「一键验证」串起 native → 外部引擎 → 对账。
 
 ### 多引擎对账
 
-![多引擎对账](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/vendor-reconcile.png)
+![多引擎对账](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/vendor-reconcile.png)
 
 把同一策略同一区间跑到多个引擎（backtrader / rqalpha / zipline / veighna / nautilus / lean / freqtrade / unitrader paper），逐笔委托与日权益对账（MATCH / KNOWN_DIFF / MISMATCH）。上半是各引擎的安装情况（pip 包有没有装、能跑的模式），下半是对账报告与引擎结果（每份结果可下载、与 native 对账、删除）。外部引擎需要自己装对应的包；unitrader paper 不需要。
 
 ### 模拟盘
 
-![模拟盘](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/paper-trading.png)
+![模拟盘](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/paper-trading.png)
 
 `finhack trader run --vendor=unitrader channel=paper` 的每次运行一行（策略、撮合模式、区间、收益、期末权益、委托 / 成交 / 快照数）；「三张表 ›」看明细：净值 / 持仓 / 盈亏曲线，委托 / 成交 / 快照三张表（可复制 CSV、与 native 对账）；页顶「发起模拟盘」直接在页面上跑一次。
 
 ### 回测中心
 
-![回测中心](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/backtest-center.png)
+![回测中心](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/backtest-center.png)
 
 全部回测记录（按策略名 / 市场 / 引擎 / 频率 / 夏普 / 收益 / 日期筛选，分页）：时间、策略、引擎、市场、收益、夏普、最大回撤、成交数、大小、区间；点一行进报告（编辑器同时切到这份报告所属的策略，有未保存的修改时不切并有提示）；勾选多条「对比」（收益曲线叠在一起）、「删」。直接跑一次见上面的编辑器。
 
@@ -104,7 +104,7 @@ LLM（GPT / Kimi）或遗传规划（gplearn）生成公式 → 计算并分析 
 
 ### 模型训练
 
-![模型训练](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/model-training.png)
+![模型训练](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/model-training.png)
 
 - 特征因子（手输或「选择」从因子库勾选）、算法（LightGBM / sklearn）、损失、标签（abs / rnd …）、市场 / 频率、三个日期（验证 / 训练 / 预测）、shift。
 - LightGBM 超参：学习率、叶子数、估计器轮数、早停轮数等；「⚙ 超参搜索」。
@@ -113,7 +113,7 @@ LLM（GPT / Kimi）或遗传规划（gplearn）生成公式 → 计算并分析 
 
 ### 模型管理
 
-![模型管理](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/model-management.png)
+![模型管理](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/model-management.png)
 
 已训练模型（接口上限 100）：今日新训练 / 今日 pred 产出 / 模型监控（调度任务 `model_monitor`）三张卡；表里每个模型的 model_id、IC、算法、市场、标签、shift、loss、特征数、特征、训练区间；点击行看预测曲线；「立即产出今日 pred」（每个交易日盘后对全部模型算一次预测）、「对比最近 20 个按 IC 排序」、按 model_id / label 搜索。
 
@@ -123,7 +123,7 @@ LLM（GPT / Kimi）或遗传规划（gplearn）生成公式 → 计算并分析 
 
 | | |
 |---|---|
-| ![数据管理（上）](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/data-management.png) | ![数据管理（下）](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/data-management-2.png) |
+| ![数据管理（上）](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/data-management.png) | ![数据管理（下）](https://raw.githubusercontent.com/FinHackCN/finhack/main/docs/assets/data-management-2.png) |
 
 - 健康检查卡：0～100 分（`finhack check` 的报告），「重新检查」。没有采集库、行情按文件存放的项目按文件口径体检，不因「没有库」扣分。
 - **数据供应**：每个行情源（QMT / 掘金 / tushare / akshare …）该哪天到、到没到——按近两个月的数据文件与交易日历推算；项目还没接过任何行情源时显示引导。
