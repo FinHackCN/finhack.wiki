@@ -1,5 +1,7 @@
 # FinHack 文档
 
+> **适用读者**：所有读者 ｜ **前置**：无
+
 从装到用，按顺序读这三篇就能把全流程跑通：
 
 | # | 文档 | 你会得到 |
@@ -19,7 +21,9 @@
 | 回测 | [回测与策略.md](https://github.com/FinHackCN/finhack/wiki/%E5%9B%9E%E6%B5%8B%E4%B8%8E%E7%AD%96%E7%95%A5)——策略 API、规则参数、撮合时点、两个策略目录、结果与报告、多引擎对账 |
 | 模拟盘 / 实盘 | [模拟盘与实盘.md](https://github.com/FinHackCN/finhack/wiki/%E6%A8%A1%E6%8B%9F%E7%9B%98%E4%B8%8E%E5%AE%9E%E7%9B%98)、[模拟盘三张表schema.md](https://github.com/FinHackCN/finhack/wiki/%E6%A8%A1%E6%8B%9F%E7%9B%98%E4%B8%89%E5%BC%A0%E8%A1%A8schema)、[模拟盘上线检查单.md](https://github.com/FinHackCN/finhack/wiki/%E6%A8%A1%E6%8B%9F%E7%9B%98%E4%B8%8A%E7%BA%BF%E6%A3%80%E6%9F%A5%E5%8D%95) |
 | 框架本身 | [架构与扩展.md](https://github.com/FinHackCN/finhack/wiki/%E6%9E%B6%E6%9E%84%E4%B8%8E%E6%89%A9%E5%B1%95)——一条命令怎么走、怎么加模块 / 数据源 / 引擎 |
-| 疑难 | [常见问题.md](https://github.com/FinHackCN/finhack/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) |
+| 配置 | [配置参考.md](https://github.com/FinHackCN/finhack/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E8%80%83)——每个配置文件的键、类型、模板默认值、说明（从模板自动生成） |
+| 疑难 | [常见问题.md](https://github.com/FinHackCN/finhack/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)、[术语表.md](https://github.com/FinHackCN/finhack/wiki/%E6%9C%AF%E8%AF%AD%E8%A1%A8) |
+| 贡献者 | [开发与测试.md](https://github.com/FinHackCN/finhack/wiki/%E5%BC%80%E5%8F%91%E4%B8%8E%E6%B5%8B%E8%AF%95)、[文档规范.md](https://github.com/FinHackCN/finhack/wiki/%E6%96%87%E6%A1%A3%E8%A7%84%E8%8C%83) |
 
 其它：[CHANGELOG.md](https://github.com/FinHackCN/finhack/blob/main/CHANGELOG.md)（每次行为性改动与回滚方法）、[PRELOAD_CONFIG_GUIDE.md](https://github.com/FinHackCN/finhack/blob/main/PRELOAD_CONFIG_GUIDE.md)（回测预加载配置）。
 
