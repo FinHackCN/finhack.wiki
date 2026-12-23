@@ -25,6 +25,6 @@
 | 疑难 | [常见问题.md](https://github.com/FinHackCN/finhack/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)、[术语表.md](https://github.com/FinHackCN/finhack/wiki/%E6%9C%AF%E8%AF%AD%E8%A1%A8) |
 | 贡献者 | [开发与测试.md](https://github.com/FinHackCN/finhack/wiki/%E5%BC%80%E5%8F%91%E4%B8%8E%E6%B5%8B%E8%AF%95)、[文档规范.md](https://github.com/FinHackCN/finhack/wiki/%E6%96%87%E6%A1%A3%E8%A7%84%E8%8C%83) |
 
-其它：[CHANGELOG.md](https://github.com/FinHackCN/finhack/blob/main/CHANGELOG.md)（每次行为性改动与回滚方法）、[PRELOAD_CONFIG_GUIDE.md](https://github.com/FinHackCN/finhack/blob/main/PRELOAD_CONFIG_GUIDE.md)（回测预加载配置）。
+其它：[CHANGELOG.md](https://github.com/FinHackCN/finhack/blob/main/CHANGELOG.md)（每次行为性改动与回滚方法）、[PRELOAD_CONFIG_GUIDE.md](https://github.com/FinHackCN/finhack/blob/main/PRELOAD_CONFIG_GUIDE.md)（回测取数与提速：universe / parquet 缓存 / 内存）。
 
 本页里的截图与命令行输出来自一份按「快速开始」搭起来的演示项目（100 只 A 股、2019～2025 日线）；数据不同，图里的数字自然不同，演示数据的来源见快速开始一文；素材在 `assets/`。

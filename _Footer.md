@@ -1,1 +1,1 @@
-文档源码在仓库 [docs/](https://github.com/FinHackCN/finhack/tree/main/docs)；这里是它的同步副本，由维护者用脚本同步（不是自动的，可能滞后）。发现错误请提 [Issue](https://github.com/FinHackCN/finhack/issues)。
+文档源码在仓库 [docs/](https://github.com/FinHackCN/finhack/tree/main/docs)；这里是它的同步副本：文档变更推送到 main 后由 [GitHub Actions](https://github.com/FinHackCN/finhack/actions/workflows/wiki-sync.yml) 自动同步（脚本 [`script/wiki_sync.py`](https://github.com/FinHackCN/finhack/blob/main/script/wiki_sync.py)）。发现错误请到仓库提 [Issue](https://github.com/FinHackCN/finhack/issues)。
